@@ -15,26 +15,25 @@
     ],
     "license": "MIT",
     "require": {
-        "php": "^8.2",
+        "php": "^8.3",
         "guzzlehttp/guzzle": "^7.0.1",
-        "laravel/framework": "^12.0",
+        "laravel/framework": "^13.0",
         "laravel/sanctum": "^4.3",
-        "laravel/tinker": "^2.11",
+        "laravel/tinker": "^3.0",
         "spatie/commonmark-highlighter": "^3.0",
         "uspdev/laravel-replicado": "^1.0",
         "uspdev/laravel-tools": "^1.5",
-        "uspdev/laravel-usp-theme": "^2.8.23",
+        "uspdev/laravel-usp-theme": "^2.8.46",
         "uspdev/senhaunica-socialite": "^4.5"
     },
     "require-dev": {
-        "spatie/laravel-ignition": "^2.11",
         "fakerphp/faker": "^1.9.1",
         "laravel/dusk": "^8.3",
         "laravel/sail": "^1.53",
         "lucascudo/laravel-pt-br-localization": "^3.0",
         "mockery/mockery": "^1.4.4",
-        "nunomaduro/collision": "^8.9",
-        "phpunit/phpunit": "^11.5"
+        "nunomaduro/collision": "^8.9|^9.0",
+        "phpunit/phpunit": "^11.5.3|^12.0"
     },
     "autoload": {
         "psr-4": {
